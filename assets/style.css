@@ -112,7 +112,7 @@ html { scroll-behavior: smooth; }
 .store.soon { position: relative; border-style: dashed; border-color: #9A9396; cursor: default; }
 .store.soon > svg, .store.soon > span { opacity: .5; }
 .store.soon:hover { transform: none; box-shadow: none; }
-.soon-badge { position: absolute; top: -9px; right: -8px; padding: 2px 8px; border-radius: 999px; background: var(--primary); color: #fff; font-style: normal; font-size: .62rem; font-weight: 700; letter-spacing: .02em; }
+.soon-badge { position: absolute; top: -9px; right: -8px; padding: 2px 8px; border-radius: 999px; background: #0F766E; color: #fff; font-style: normal; font-size: .62rem; font-weight: 700; letter-spacing: .02em; }
 @media (max-width: 640px) { #download { scroll-margin-top: 106px; } .store { flex: 1 1 100%; justify-content: center; } }
 .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-bottom: 18px; }
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; transition: box-shadow .2s, transform .2s; }
