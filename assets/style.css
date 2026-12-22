@@ -40,6 +40,21 @@
 }
 .theme-dentfolyo .hero { box-shadow: 0 10px 24px rgba(15, 118, 110, .12); }
 .project.theme-dentfolyo:hover { box-shadow: 0 8px 32px rgba(15, 118, 110, .16); }
+/* Figoku sayfaları ve kartı: mor tema (uygulamanın uzay bölümü) */
+.theme-figoku {
+  --primary: #6245AE;
+  --primary-soft: #F0EAFE;
+  --primary-light: #D8CBFA;
+  --bg: #F7F5FB;
+  --surface-soft: #F3EFFB;
+  --border: #E6E0F2;
+  --shadow: 0 10px 30px rgba(60, 40, 120, 0.08);
+  --hero-bg: linear-gradient(135deg, #F0EAFE 0%, #D8CBFA 100%);
+  --cover: linear-gradient(135deg, #B49CF0 0%, #6245AE 100%);
+}
+.theme-figoku .hero { box-shadow: 0 10px 24px rgba(98, 69, 174, .12); }
+.theme-figoku .btn-primary:hover { background: #4F3692; border-color: #4F3692; }
+.project.theme-figoku:hover { box-shadow: 0 8px 32px rgba(98, 69, 174, .16); }
 html[lang="tr"] [data-lang="en"], html[lang="en"] [data-lang="tr"] { display: none !important; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 400 15px/1.6 var(--font); }
