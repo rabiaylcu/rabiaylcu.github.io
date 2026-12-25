@@ -66,13 +66,14 @@ a { color: var(--primary); }
 .nav { position: sticky; top: 0; z-index: 10; background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
 .nav .container { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; flex-wrap: wrap; }
 .brand { display: inline-flex; align-items: center; font-weight: 500; font-size: 1.05rem; color: var(--text); text-decoration: none; }
-.brand .ry { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; margin-right: 10px; border-radius: 10px; border: 1px solid var(--primary-light); background: var(--primary-soft); color: var(--primary); font-weight: 700; font-size: .85rem; }
-.brand .code { margin-left: 6px; color: var(--primary); font-weight: 600; }
+.brand .ry { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; margin-right: 10px; border-radius: 10px; border: 1px solid #ABA4A7; background: #E4E0E2; color: #C8102E; font-weight: 700; font-size: .85rem; }   /* her sayfada aynı, uygulama rengini almaz */
+.brand .code { margin-left: 6px; color: #C8102E; font-weight: 600; }
 .nav-links { display: flex; align-items: center; gap: 26px; flex-wrap: wrap; margin-left: auto; }
 .nav-links + .lang-toggle { margin-left: 10px; }
 .nav-links a { color: var(--muted); text-decoration: none; font-weight: 500; font-size: .95rem; }
 .nav-links a:hover, .nav-links a.active { color: var(--primary); }
 .lang-toggle { display: inline-flex; border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
+.lang-toggle { --primary-soft: #E4E0E2; --primary: #C8102E; --border: #EDE3E7; }   /* RY gibi her sayfada aynı: gri zemin, kırmızı yazı */
 .lang-toggle button { font: 600 .72rem var(--font); letter-spacing: .04em; border: 0; background: transparent; color: var(--muted); padding: 4px 9px; cursor: pointer; }
 html[lang="tr"] .lang-toggle [data-set-lang="tr"], html[lang="en"] .lang-toggle [data-set-lang="en"] { background: var(--primary-soft); color: var(--primary); }
 
