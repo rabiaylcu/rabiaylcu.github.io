@@ -64,9 +64,9 @@ a { color: var(--primary); }
 
 /* Menü */
 .nav { position: sticky; top: 0; z-index: 10; background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
-.nav .container { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; flex-wrap: wrap; }
+.nav .container { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; flex-wrap: wrap; }
 .brand { display: inline-flex; align-items: center; font-weight: 500; font-size: 1.05rem; color: var(--text); text-decoration: none; }
-.brand .ry { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; margin-right: 10px; border-radius: 10px; background: var(--primary-soft); color: var(--primary); font-weight: 700; font-size: .85rem; }
+.brand .ry { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; margin-right: 10px; border-radius: 10px; border: 1px solid var(--primary-light); background: var(--primary-soft); color: var(--primary); font-weight: 700; font-size: .85rem; }
 .brand .code { margin-left: 6px; color: var(--primary); font-weight: 600; }
 .nav-links { display: flex; align-items: center; gap: 26px; flex-wrap: wrap; margin-left: auto; }
 .nav-links + .lang-toggle { margin-left: 10px; }
@@ -140,7 +140,7 @@ h2.label { margin: 40px 0 12px; }
 .btn-primary:hover { background: #A50D26; border-color: #A50D26; }
 /* İndir bölümü: iki mağaza düğmesi (WordHook sayfası) */
 html { scroll-behavior: smooth; }
-#download { scroll-margin-top: 74px; }   /* menü (67 px) + küçük boşluk; üstteki kart görünmez */
+#download { scroll-margin-top: 81px; }   /* menü (73 px) + küçük boşluk; üstteki kart görünmez */
 .store-note { margin: 0 0 14px; font-size: .92rem; color: var(--muted); }
 .stores { display: flex; flex-wrap: wrap; gap: 12px; }
 .store { display: inline-flex; align-items: center; gap: 10px; min-width: 176px; padding: 9px 18px 9px 14px; border-radius: 12px; background: #fff; border: 1.5px solid #1F1B1D; color: #1F1B1D !important; text-decoration: none !important; line-height: 1.15; font-weight: 700; font-size: 1.12rem; transition: transform .15s, box-shadow .15s; }
