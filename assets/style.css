@@ -50,7 +50,7 @@
   --border: #EEE6D2;
   --shadow: 0 10px 30px rgba(90, 65, 10, 0.08);
   --hero-bg: linear-gradient(135deg, #FFF3D0 0%, #FBDF94 100%);
-  --cover: linear-gradient(135deg, #FFF0C2 0%, #FAD873 100%);
+  --cover: linear-gradient(135deg, #FFE08A 0%, #F2B632 100%);
 }
 .theme-figoku .hero { box-shadow: 0 10px 24px rgba(138, 90, 0, .12); }
 .theme-figoku .btn-primary:hover { background: #6E4700; border-color: #6E4700; }
